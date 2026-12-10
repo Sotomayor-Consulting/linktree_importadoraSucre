@@ -1,34 +1,32 @@
 {
   "config": {
-    "title": "Boost Oxygen Ecuador",
-    "description": "Oxígeno suplementario al 95% en un formato portátil, ligero y listo para usar. Apoyo recreativo para la altura, el deporte y el cansancio diario.",
-    "theme": "green",
+    "title": "Importadora Sucre",
+    "description": "En Importadora Sucre nos dedicamos a la importación de insumos para la industria textil.",
+    "theme": "blue",
     "font": "modern",
-    "copyright": "© 2027 Boost Oxygen Ecuador"
+    "copyright": "© 2027 Importadora Sucre"
   },
   "artist": {
-    "name": "Boost Oxygen Ecuador",
-    "description": "Oxígeno suplementario al 95% en un formato portátil, ligero y listo para usar",
-    "bio": "El deporte o el día a día te exigen más",
-    "picture": "/img/Asset-1.png"
+    "name": "Importadora Sucre",
+    "description": "En Importadora Sucre nos dedicamos a la importación de insumos para la industria textil.",
+    "bio": "productos hechos para ti, con la mejor calidad",
+    "picture": "/img/importadora-icon.png"
   },
   "socials": {
-    "instagram": "https://www.instagram.com/boostoxygenecuador/",
-    "facebook": "https://www.facebook.com/BoostOxygenEcuador/",
-    "youtube": "https://www.youtube.com/@BoostOxygenEcuador"
+    "instagram": "https://www.instagram.com/importadora_sucre_ec/"
   },
   "booking": {
-    "email": "info@boostoxygenecuador.com"
+    "email": "info@importadorasucre.ec"
   },
   "links": [
     {
       "label": "Haz tu pedido por whatsapp",
-      "url": "https://wa.me/593994379961",
+      "url": "https://wa.me/593968844557",
       "icon": "whatsapp"
     },
     {
       "label": "Conoce nuestros servicios",
-      "url": "https://boostoxygenecuador.com/",
+      "url": "https://importadorasucre.ec/",
       "icon": "website"
     }
   ]
